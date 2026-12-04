@@ -3,6 +3,7 @@
 </p>
 
 <div align="center">
+  <a href="https://poinfra-ai.github.io/"><img src="https://img.shields.io/badge/Website-poinfra--ai.github.io-245e91?logo=googlechrome&logoColor=white" alt="Website"></a>
   <a href="#projects"><img src="https://img.shields.io/badge/Papers-arXiv-B31B1B?logo=arxiv" alt="Papers"></a>
   <a href="#getting-started"><img src="https://img.shields.io/badge/Getting_Started-Guide-8A2BE2?logo=readthedocs" alt="Getting started"></a>
   <a href="#projects"><img src="https://img.shields.io/badge/Code-Project_Repositories-181717?logo=github" alt="Project repositories"></a>
@@ -88,7 +89,7 @@ Evaluation covers task success rate, return, win rate, inference time, and perfo
 | **G2MAF** | Test-time gradient guidance for multi-agent flow policies | [arXiv](https://arxiv.org/abs/2609.31286) | [Website](https://g2maf.github.io/) | [G2MAF-release](https://github.com/g2maf/G2MAF) |
 | **MA-WAM** | Multi-agent world-action modeling for test-time planning | [arXiv](https://arxiv.org/abs/2609.31281) | [Website](https://ma-wam.github.io/) | [MA-WAM-release](https://github.com/ma-wam/MA-WAM) |
 
-All linked repositories are public. G2MAF and MA-WAM currently contain a project README, with no implementation files yet. Implementation links above refer to separate project releases, rather than modules integrated into a single package.
+All linked repositories are public. Implementation links above refer to separate project releases, rather than modules integrated into a single package.
 
 ## Research motivations
 
@@ -175,11 +176,21 @@ We welcome discussions about generative policy optimization, reproducibility, an
 
 ## Citation
 
-Please cite the papers corresponding to the methods and resources you use. BibTeX entries are available in each project's repository or website. 
+If POInfra helps your research, please cite it as follows. Please also cite the papers corresponding to the methods you use; BibTeX entries are available on each project's website.
+
+```bibtex
+@misc{zou2026poinfra,
+  title        = {{POInfra}: Policy Optimization for Generative Models},
+  author       = {Zou, Guowei and Wu, Hejun},
+  year         = {2026},
+  howpublished = {\url{https://github.com/POInfra-AI/POInfra}},
+  note         = {Project page: \url{https://poinfra-ai.github.io/}}
+}
+```
 
 ## Maintainer
 
-[Guowei Zou](https://guowei-zou.github.io/Guowei-Zou/) · Sun Yat-sen University
+[Guowei Zou](https://guowei-zou.github.io/Guowei-Zou/) · Sun Yat-sen University · Website: [poinfra-ai.github.io](https://poinfra-ai.github.io/)
 
 ## Further Directions for Real-World Deployment
 

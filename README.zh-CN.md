@@ -3,6 +3,7 @@
 </p>
 
 <div align="center">
+  <a href="https://poinfra-ai.github.io/"><img src="https://img.shields.io/badge/Website-poinfra--ai.github.io-245e91?logo=googlechrome&logoColor=white" alt="Website"></a>
   <a href="#项目"><img src="https://img.shields.io/badge/Papers-arXiv-B31B1B?logo=arxiv" alt="Papers"></a>
   <a href="#快速开始"><img src="https://img.shields.io/badge/Getting_Started-Guide-8A2BE2?logo=readthedocs" alt="Getting started"></a>
   <a href="#项目"><img src="https://img.shields.io/badge/Code-Project_Repositories-181717?logo=github" alt="Project repositories"></a>
@@ -88,7 +89,7 @@ POInfra 的核心目标是推动具身智能落地，让机器人走进工厂和
 | **G2MAF** | 多智能体流策略的测试时梯度引导 | [arXiv](https://arxiv.org/abs/2609.31286) | [项目页](https://g2maf.github.io/) | [G2MAF-release](https://github.com/g2maf/G2MAF) |
 | **MA-WAM** | 用于测试时规划的多智能体世界动作建模 | [arXiv](https://arxiv.org/abs/2609.31281) | [项目页](https://ma-wam.github.io/) | [MA-WAM-release](https://github.com/ma-wam/MA-WAM) |
 
-所有链接的仓库均已公开。G2MAF 和 MA-WAM 目前只有项目 README，尚未包含实现代码。上表中的实现链接指向各项目的独立发布版本，目前尚未整合为统一软件包。
+所有链接的仓库均已公开。上表中的实现链接指向各项目的独立发布版本，目前尚未整合为统一软件包。
 
 ## 研究动机
 
@@ -175,11 +176,21 @@ cd d2ppo-release
 
 ## 引用
 
-使用相关方法或资源时，请引用对应论文。各项目仓库或网站提供 BibTeX。
+如果 POInfra 对你的研究有帮助，请按以下格式引用；使用具体方法时，也请引用对应论文，BibTeX 见各项目网站。
+
+```bibtex
+@misc{zou2026poinfra,
+  title        = {{POInfra}: Policy Optimization for Generative Models},
+  author       = {Zou, Guowei and Wu, Hejun},
+  year         = {2026},
+  howpublished = {\url{https://github.com/POInfra-AI/POInfra}},
+  note         = {Project page: \url{https://poinfra-ai.github.io/}}
+}
+```
 
 ## 维护者
 
-[Guowei Zou](https://guowei-zou.github.io/Guowei-Zou/) · 中山大学
+[Guowei Zou](https://guowei-zou.github.io/Guowei-Zou/) · 中山大学 · 网站：[poinfra-ai.github.io](https://poinfra-ai.github.io/)
 
 ## 面向实际部署的进一步探索
 
