@@ -3,10 +3,10 @@
 </p>
 
 <div align="center">
-  <a href="https://poinfra-ai.github.io/"><img src="https://img.shields.io/badge/Website-poinfra--ai.github.io-245e91?logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://poinfra-ai.github.io/"><img src="https://img.shields.io/badge/Homepage-poinfra--ai.github.io-245e91?logo=googlechrome&logoColor=white" alt="Homepage"></a>
   <a href="#项目"><img src="https://img.shields.io/badge/Papers-arXiv-B31B1B?logo=arxiv" alt="Papers"></a>
-  <a href="#快速开始"><img src="https://img.shields.io/badge/Getting_Started-Guide-8A2BE2?logo=readthedocs" alt="Getting started"></a>
   <a href="#项目"><img src="https://img.shields.io/badge/Code-Project_Repositories-181717?logo=github" alt="Project repositories"></a>
+  <a href="https://youtu.be/LGSe9EpH0lU"><img src="https://img.shields.io/badge/Video-Overview-FF0000?logo=youtube" alt="Video"></a>
 </div>
 
 <div align="center">
@@ -18,11 +18,19 @@
 
 <h1 align="center"><sub>POInfra：生成模型的策略优化</sub></h1>
 
-**POInfra 聚焦生成模型的策略优化。** 我们研究如何将扩散模型与流模型用于策略建模，如何通过强化学习改进策略，以及如何利用推理时的额外计算提升决策质量。
+<p align="center"><b>🌐 主页：<a href="https://poinfra-ai.github.io/">poinfra-ai.github.io</a></b> —— 研究版图、项目、结果、视频与最新动态</p>
 
-我们的研究始于 **D2PPO**，将扩散策略预训练中的分散正则化与 PPO 微调相结合，随后扩展到高效的一步策略、多智能体协同生成、在线微调，以及推理时引导与规划。共同目标是将表达能力强的生成模型转化为有效的决策策略。
+**POInfra 聚焦生成模型的策略优化。** 我们的工作分为三个阶段：**离线学习**，从演示和固定数据集中学习扩散与流策略；**在线强化学习策略优化**，通过环境反馈改进这些策略；**测试时规划**，在推理时投入额外计算做出更好的决策。研究对象覆盖单智能体机器人控制和多智能体协作。
 
-**PO** 代表 **Policy Optimization（策略优化）**，**Infra** 体现了围绕这一研究方向构建可复用基础设施的目标。本仓库汇集相关方法和资源，现有实现通过各自的项目仓库运行。
+我们的研究始于 **D2PPO**，将扩散策略预训练中的分散正则化与 PPO 微调相结合，随后沿三个阶段展开：离线学习有 DM1 和 CoFlow，在线强化学习策略优化有 D2PPO、OGPO、MA-FPPO 和 TeamFlowRL，测试时规划有 G2MAF 和 MA-WAM。
+
+**PO** 代表 **Policy Optimization（策略优化）**，**Infra** 体现了围绕这一方向构建可复用基础设施的目标。POInfra 是连接这些项目的研究入口：[主页](https://poinfra-ai.github.io/)提供完整介绍，本仓库在 GitHub 上汇集论文、图示和链接，各方法的实现分别在各自的项目仓库中运行。
+
+## 研究版图
+
+<div align="center">
+  <a href="https://poinfra-ai.github.io/#research"><img src="https://raw.githubusercontent.com/POInfra-AI/poinfra-ai.github.io/main/assets/architecture_zh.png" alt="POInfra 研究版图：离线学习、在线强化学习策略优化与测试时规划，覆盖单智能体与多智能体" width="100%"></a>
+</div>
 
 ## 视频介绍
 
@@ -30,66 +38,65 @@
 
 https://github.com/user-attachments/assets/c93f9101-ff76-4da4-84df-8372ea182742
 
-<div align="center">
-  <a href="https://poinfra-ai.github.io/#research"><img src="https://raw.githubusercontent.com/POInfra-AI/poinfra-ai.github.io/main/assets/architecture_zh.png" alt="POInfra 研究架构：数据、预训练、策略优化、推理与评估" width="100%"></a>
-</div>
-
 ## 最新动态
 
-- [2026/11] 🔥 **TeamFlowRL** 开源：首个对离线预训练的多智能体流策略进行在线强化学习微调的框架，提供代码和 50 组检查点。 [Project](https://teamflowrl.github.io/) · [Paper](https://arxiv.org/abs/2611.32645) · [Video](https://youtu.be/LGSe9EpH0lU) · [Code](https://github.com/teamflowrl/TeamFlowRL) · [Models](https://huggingface.co/teamflowrl/TeamFlowRL).
-- [2026/09] 🔥 **POInfra** 正式上线，汇集从 D2PPO 开始的生成模型策略优化研究。
-- [2026/09] **MA-FPPO** 预印本已在 arXiv 上线，项目页提供策略执行视频，以及多智能体流预训练与在线微调的演示。 [Project](https://ma-fppo.github.io/) · [Paper](https://arxiv.org/abs/2609.32594) · [Code](https://github.com/ma-fppo/MA-FPPO) · [Models](https://huggingface.co/ma-fppo/MA-FPPO).
-- [2026/07] **G2MAF** 探索多智能体流策略的测试时梯度引导。 [Project](https://g2maf.github.io/) · [Paper](https://arxiv.org/abs/2609.31286) · [Code](https://github.com/g2maf/G2MAF).
-- [2026/07] **MA-WAM** 探索用于测试时规划的多智能体世界动作模型。 [Project](https://ma-wam.github.io/) · [Paper](https://arxiv.org/abs/2609.31281) · [Code](https://github.com/ma-wam/MA-WAM).
-- [2026/05] **CoFlow** 提出面向离线多智能体决策的协同少步流方法。 [Project](https://guowei-zou.github.io/coflow/) · [Paper](https://arxiv.org/abs/2605.01457) · [Code](https://github.com/Guowei-Zou/coflow-release).
-- [2026/09] **OGPO** 预印本 v2 已更新，该工作现已录用至 **ACM MM 2026**。 [Project](https://ogpo-project.github.io/) · [Paper](https://arxiv.org/abs/2601.20701v2) · [Code](https://github.com/ogpo-project/OGPO).
+- [2026/12] 🔥 **POInfra 主页**上线：[poinfra-ai.github.io](https://poinfra-ai.github.io/)。
+- [2026/09] **POInfra** 正式上线。 [Code](https://github.com/POInfra-AI/POInfra) · [Video](https://youtu.be/LGSe9EpH0lU)
 
-- [2025/10] **DM1** introduces 分散正则化下的 MeanFlow 一步机器人操作. [Project](https://guowei-zou.github.io/dm1/) · [Paper](https://arxiv.org/abs/2510.07865) · [Code](https://github.com/Guowei-Zou/dm1-release).
-- [2025/08] **D2PPO** 提出带分散损失的扩散策略优化方法，该工作现已录用至 **AAAI 2026**。 [Project](https://guowei-zou.github.io/d2ppo/) · [Paper](https://arxiv.org/abs/2508.02644) · [Code](https://github.com/Guowei-Zou/d2ppo-release).
+**离线学习**
+- [2026/05] **CoFlow** 在离线多智能体数据上训练协同流模型。 [Project](https://guowei-zou.github.io/coflow/) · [Paper](https://arxiv.org/abs/2605.01457) · [Code](https://github.com/Guowei-Zou/coflow-release)
+- [2025/10] **DM1** 从演示中训练机器人操作的一步 MeanFlow 策略。 [Project](https://guowei-zou.github.io/dm1/) · [Paper](https://arxiv.org/abs/2510.07865) · [Code](https://github.com/Guowei-Zou/dm1-release)
 
-## 设计理念与研究方向
+**在线强化学习策略优化**
+- [2026/11] **TeamFlowRL** 对去中心化多智能体流策略做在线团队策略优化。 [Project](https://teamflowrl.github.io/) · [Paper](https://arxiv.org/abs/2611.32645) · [Code](https://github.com/teamflowrl/TeamFlowRL) · [Models](https://huggingface.co/teamflowrl/TeamFlowRL) · [Video](https://youtu.be/LGSe9EpH0lU)
+- [2026/09] **MA-FPPO** 在线微调经流模型预训练的多智能体策略。 [Project](https://ma-fppo.github.io/) · [Paper](https://arxiv.org/abs/2609.32594) · [Code](https://github.com/ma-fppo/MA-FPPO) · [Models](https://huggingface.co/ma-fppo/MA-FPPO)
+- [2026/01] **OGPO** 在线优化一步生成策略，用于实时控制；已录用至 **ACM MM 2026**。 [Project](https://ogpo-project.github.io/) · [Paper](https://arxiv.org/abs/2601.20701v2) · [Code](https://github.com/ogpo-project/OGPO)
+- [2025/08] **D2PPO** 预训练扩散策略并用 PPO 微调；已录用至 **AAAI 2026**。 [Project](https://guowei-zou.github.io/d2ppo/) · [Paper](https://arxiv.org/abs/2508.02644) · [Code](https://github.com/Guowei-Zou/d2ppo-release)
 
-POInfra 的核心目标是推动具身智能落地，让机器人走进工厂和千家万户，在真实环境中完成有用的工作，创造生产力和实际价值。围绕这一目标，我们关注一个核心问题：**如何让生成模型从学习已有行为，走向能够持续改进、适应新任务并高效执行的决策策略？**
+**测试时规划**
+- [2026/07] **G2MAF** 测试时用 Q 值梯度引导多智能体流策略。 [Project](https://g2maf.github.io/) · [Paper](https://arxiv.org/abs/2609.31286) · [Code](https://github.com/g2maf/G2MAF)
+- [2026/07] **MA-WAM** 测试时用多智能体世界动作模型做规划。 [Project](https://ma-wam.github.io/) · [Paper](https://arxiv.org/abs/2609.31281) · [Code](https://github.com/ma-wam/MA-WAM)
 
-面向机器人控制与多智能体协作，我们将研究组织为**数据、预训练、策略优化、推理和评估**五个相互关联的环节，研究如何从经验中学习、通过反馈改进，并在有限的交互和计算资源下做出有效决策。
+## 三个阶段，一个核心问题
 
-### 从经验中学习，为策略改进建立基础
+POInfra 的核心目标是推动具身智能落地，让机器人走进工厂和千家万户，在真实环境中完成有用的工作，创造生产力和实际价值。围绕这一目标，我们关注一个核心问题：**如何让生成模型从学习已有行为，走向能够持续改进、适应新任务并高效执行的决策策略？** 我们分三个阶段回答这个问题，每个阶段都同时研究单智能体机器人控制和多智能体协作。
 
-离线演示与交互轨迹为预训练提供行为经验。**D2PPO** 在扩散策略预训练中引入分散正则化，**DM1** 研究这一正则化在机器人操作的 MeanFlow 策略中的应用。这些工作关注表征多样性与高效动作生成，为后续策略学习建立基础。**CoFlow** 将离线数据学习拓展到多智能体的协同少步轨迹生成。
+### 1. 离线学习
 
-### 通过环境反馈优化生成策略
+从演示和固定数据集中学习扩散与流策略。
 
-策略优化是 POInfra 的核心。**D2PPO** 通过 PPO 微调扩散策略，**OGPO** 研究面向实时机器人控制的一步生成策略优化，**MA-FPPO** 研究多智能体决策中的流策略预训练与在线微调。**TeamFlowRL** 在去噪轨迹上构建团队策略目标，以共享团队优势和逐智能体的轨迹比率裁剪在线微调去中心化流策略。围绕这些不同类型的生成模型，我们研究如何利用已有经验，并通过任务反馈探索更好的行为。
+- **单智能体：** **DM1** 给 MeanFlow 加入分散正则化，实现一步机器人操作。
+- **多智能体：** **CoFlow** 从离线多智能体数据中学习协同的少步流策略。
 
-### 在执行时兼顾响应速度与决策质量
+### 2. 在线强化学习策略优化
 
-**DM1** 与 **OGPO** 研究一步生成策略，减少动作生成所需的计算。**G2MAF** 通过 Q 值梯度引导，将多智能体流策略的动作调整到估计价值更高的方向。**MA-WAM** 研究用于测试时规划的多智能体世界动作模型。这些方向分别关注动作生成速度、动作价值和未来结果的预测。
+先离线预训练，再通过环境反馈改进策略。
 
-### 以任务结果与部署成本检验研究进展
+- **单智能体：** **D2PPO** 用 PPO 微调带分散损失的扩散策略；**OGPO** 对一步生成策略做在线强化学习，面向实时控制。
+- **多智能体：** **MA-FPPO** 与 **TeamFlowRL** 在线微调经流模型预训练的多智能体策略。
 
-我们根据任务特点，评估成功率、回报、胜率、推理时间和真机表现，同时关注获得这些表现所需的数据、交互与计算成本。评估结果进一步指导预训练、策略优化和推理方法的设计，让方法改进服务于实际部署。
+### 3. 测试时规划
+
+推理时引导或规划动作。
+
+- **多智能体：** **G2MAF** 用 Q 值梯度引导多智能体流策略；**MA-WAM** 用多智能体世界动作模型做规划。
+
+所有方法都用成功率、回报或胜率、推理时间和真机表现来检验，同时关注达到这些表现所需的数据、交互与计算成本。
 
 ## 项目
 
-### 机器人控制
+| 阶段 | 场景 | 方法 | 研究内容 | 论文 | 项目页 | 代码 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 离线学习 | 单智能体 | **DM1** | 带分散正则化的一步 MeanFlow 操作策略 | [arXiv](https://arxiv.org/abs/2510.07865) | [项目页](https://guowei-zou.github.io/dm1/) | [DM1-release](https://github.com/Guowei-Zou/dm1-release) |
+| 离线学习 | 多智能体 | **CoFlow** | 面向离线多智能体决策的协同少步流生成 | [arXiv](https://arxiv.org/abs/2605.01457) | [项目页](https://guowei-zou.github.io/coflow/) | [CoFlow-release](https://github.com/Guowei-Zou/coflow-release) |
+| 在线强化学习 | 单智能体 | **D2PPO** | 分散损失下的扩散策略预训练与 PPO 微调 | [AAAI 2026 / arXiv](https://arxiv.org/abs/2508.02644) | [项目页](https://guowei-zou.github.io/d2ppo/) | [D2PPO-release](https://github.com/Guowei-Zou/d2ppo-release) |
+| 在线强化学习 | 单智能体 | **OGPO** | 面向实时机器人控制的一步生成式策略优化 | [ACM MM 2026 / arXiv](https://arxiv.org/abs/2601.20701v2) | [项目页](https://ogpo-project.github.io/) | [OGPO](https://github.com/ogpo-project/OGPO) |
+| 在线强化学习 | 多智能体 | **MA-FPPO** | 多智能体流预训练策略优化 | [arXiv](https://arxiv.org/abs/2609.32594) · [Models](https://huggingface.co/ma-fppo/MA-FPPO) | [项目页](https://ma-fppo.github.io/) | [MA-FPPO-release](https://github.com/ma-fppo/MA-FPPO) |
+| 在线强化学习 | 多智能体 | **TeamFlowRL** | 多智能体流策略的在线团队策略优化 | [arXiv](https://arxiv.org/abs/2611.32645) · [Models](https://huggingface.co/teamflowrl/TeamFlowRL) | [项目页](https://teamflowrl.github.io/) | [TeamFlowRL](https://github.com/teamflowrl/TeamFlowRL) |
+| 测试时规划 | 多智能体 | **G2MAF** | 多智能体流策略的测试时梯度引导 | [arXiv](https://arxiv.org/abs/2609.31286) | [项目页](https://g2maf.github.io/) | [G2MAF-release](https://github.com/g2maf/G2MAF) |
+| 测试时规划 | 多智能体 | **MA-WAM** | 用于测试时规划的多智能体世界动作建模 | [arXiv](https://arxiv.org/abs/2609.31281) | [项目页](https://ma-wam.github.io/) | [MA-WAM-release](https://github.com/ma-wam/MA-WAM) |
 
-| 方法 | 研究内容 | 论文 | 项目页 | 代码 |
-| --- | --- | --- | --- | --- |
-| **D2PPO** | 分散损失下的扩散策略预训练与 PPO 微调 | [AAAI 2026 / arXiv](https://arxiv.org/abs/2508.02644) | [项目页](https://guowei-zou.github.io/d2ppo/) | [D2PPO-release](https://github.com/Guowei-Zou/d2ppo-release) |
-| **DM1** | 分散正则化下的 MeanFlow 一步机器人操作 | [arXiv](https://arxiv.org/abs/2510.07865) | [项目页](https://guowei-zou.github.io/dm1/) | [DM1-release](https://github.com/Guowei-Zou/dm1-release) |
-| **OGPO** | 面向实时机器人控制的一步生成式策略优化 | [ACM MM 2026 / arXiv](https://arxiv.org/abs/2601.20701v2) | [项目页](https://ogpo-project.github.io/) | [OGPO](https://github.com/ogpo-project/OGPO) |
-
-### 多智能体决策
-
-| 方法 | 研究内容 | 论文 | 项目页 | 代码 |
-| --- | --- | --- | --- | --- |
-| **CoFlow** | 面向离线多智能体决策的协同少步流生成 | [arXiv](https://arxiv.org/abs/2605.01457) | [项目页](https://guowei-zou.github.io/coflow/) | [CoFlow-release](https://github.com/Guowei-Zou/coflow-release) |
-| **MA-FPPO** | 多智能体流预训练策略优化 | [arXiv](https://arxiv.org/abs/2609.32594) · [Models](https://huggingface.co/ma-fppo/MA-FPPO) | [项目页](https://ma-fppo.github.io/) | [MA-FPPO-release](https://github.com/ma-fppo/MA-FPPO) |
-| **TeamFlowRL** | 多智能体流策略的在线团队策略优化 | [arXiv](https://arxiv.org/abs/2611.32645) · [Models](https://huggingface.co/teamflowrl/TeamFlowRL) | [项目页](https://teamflowrl.github.io/) | [TeamFlowRL](https://github.com/teamflowrl/TeamFlowRL) |
-| **G2MAF** | 多智能体流策略的测试时梯度引导 | [arXiv](https://arxiv.org/abs/2609.31286) | [项目页](https://g2maf.github.io/) | [G2MAF-release](https://github.com/g2maf/G2MAF) |
-| **MA-WAM** | 用于测试时规划的多智能体世界动作建模 | [arXiv](https://arxiv.org/abs/2609.31281) | [项目页](https://ma-wam.github.io/) | [MA-WAM-release](https://github.com/ma-wam/MA-WAM) |
-
-所有链接的仓库均已公开。上表中的实现链接指向各项目的独立发布版本，目前尚未整合为统一软件包。
+所有链接的仓库均已公开。各方法分别在独立仓库中发布，尚未整合为统一软件包；安装、数据、检查点和评估流程见各仓库说明。
 
 ## 研究动机
 
@@ -148,27 +155,6 @@ POInfra 的核心目标是推动具身智能落地，让机器人走进工厂和
 </p>
 
 [项目页](https://ma-wam.github.io/)
-
-## 快速开始
-
-根据你希望研究的问题选择对应实现：
-
-| 目标 | 使用入口 |
-| --- | --- |
-| 预训练扩散策略并进行 PPO 微调 | [D2PPO 安装与示例](https://github.com/Guowei-Zou/d2ppo-release) |
-| 研究机器人操作的一步生成式策略 | [DM1 安装与评估](https://github.com/Guowei-Zou/dm1-release) |
-| 研究一步策略的在线优化 | [OGPO 训练与评估](https://github.com/ogpo-project/OGPO) |
-| 使用离线多智能体数据训练协同流模型 | [CoFlow 安装与实验](https://github.com/Guowei-Zou/coflow-release#setup) |
-| 对离线预训练的多智能体流策略做在线强化学习微调 | [TeamFlowRL 训练与评估](https://github.com/teamflowrl/TeamFlowRL) |
-
-例如，可以通过以下命令获取 D2PPO 实现：
-
-```bash
-git clone https://github.com/Guowei-Zou/d2ppo-release.git
-cd d2ppo-release
-```
-
-随后按该仓库的安装说明配置环境和任务。各项目分别提供依赖、数据集、检查点及评估流程的说明。
 
 ## 参与贡献
 
