@@ -43,10 +43,6 @@ https://github.com/user-attachments/assets/c93f9101-ff76-4da4-84df-8372ea182742
 - [2026/12] 🔥 **POInfra 主页**上线：[poinfra-ai.github.io](https://poinfra-ai.github.io/)。
 - [2026/09] **POInfra** 正式上线。 [Code](https://github.com/POInfra-AI/POInfra) · [Video](https://youtu.be/LGSe9EpH0lU)
 
-**离线学习**
-- [2026/05] **CoFlow** 在离线多智能体数据上训练协同流模型。 [Project](https://guowei-zou.github.io/coflow/) · [Paper](https://arxiv.org/abs/2605.01457) · [Code](https://github.com/Guowei-Zou/coflow-release)
-- [2025/10] **DM1** 从演示中训练机器人操作的一步 MeanFlow 策略。 [Project](https://guowei-zou.github.io/dm1/) · [Paper](https://arxiv.org/abs/2510.07865) · [Code](https://github.com/Guowei-Zou/dm1-release)
-
 **在线强化学习策略优化**
 - [2026/11] **TeamFlowRL** 对去中心化多智能体流策略做在线团队策略优化。 [Project](https://teamflowrl.github.io/) · [Paper](https://arxiv.org/abs/2611.32645) · [Code](https://github.com/teamflowrl/TeamFlowRL) · [Models](https://huggingface.co/teamflowrl/TeamFlowRL) · [Video](https://youtu.be/LGSe9EpH0lU)
 - [2026/09] **MA-FPPO** 在线微调经流模型预训练的多智能体策略。 [Project](https://ma-fppo.github.io/) · [Paper](https://arxiv.org/abs/2609.32594) · [Code](https://github.com/ma-fppo/MA-FPPO) · [Models](https://huggingface.co/ma-fppo/MA-FPPO)
@@ -56,6 +52,10 @@ https://github.com/user-attachments/assets/c93f9101-ff76-4da4-84df-8372ea182742
 **测试时规划**
 - [2026/07] **G2MAF** 测试时用 Q 值梯度引导多智能体流策略。 [Project](https://g2maf.github.io/) · [Paper](https://arxiv.org/abs/2609.31286) · [Code](https://github.com/g2maf/G2MAF)
 - [2026/07] **MA-WAM** 测试时用多智能体世界动作模型做规划。 [Project](https://ma-wam.github.io/) · [Paper](https://arxiv.org/abs/2609.31281) · [Code](https://github.com/ma-wam/MA-WAM)
+
+**离线学习**
+- [2026/05] **CoFlow** 在离线多智能体数据上训练协同流模型。 [Project](https://guowei-zou.github.io/coflow/) · [Paper](https://arxiv.org/abs/2605.01457) · [Code](https://github.com/Guowei-Zou/coflow-release)
+- [2025/10] **DM1** 从演示中训练机器人操作的一步 MeanFlow 策略。 [Project](https://guowei-zou.github.io/dm1/) · [Paper](https://arxiv.org/abs/2510.07865) · [Code](https://github.com/Guowei-Zou/dm1-release)
 
 ## 三个阶段，一个核心问题
 
@@ -85,16 +85,16 @@ POInfra 的核心目标是推动具身智能落地，让机器人走进工厂和
 
 ## 项目
 
-| 阶段 | 场景 | 方法 | 研究内容 | 论文 | 项目页 | 代码 |
-| --- | --- | --- | --- | --- | --- | --- |
-| 离线学习 | 单智能体 | **DM1** | 带分散正则化的一步 MeanFlow 操作策略 | [arXiv](https://arxiv.org/abs/2510.07865) | [项目页](https://guowei-zou.github.io/dm1/) | [DM1-release](https://github.com/Guowei-Zou/dm1-release) |
-| 离线学习 | 多智能体 | **CoFlow** | 面向离线多智能体决策的协同少步流生成 | [arXiv](https://arxiv.org/abs/2605.01457) | [项目页](https://guowei-zou.github.io/coflow/) | [CoFlow-release](https://github.com/Guowei-Zou/coflow-release) |
-| 在线强化学习 | 单智能体 | **D2PPO** | 分散损失下的扩散策略预训练与 PPO 微调 | [AAAI 2026 / arXiv](https://arxiv.org/abs/2508.02644) | [项目页](https://guowei-zou.github.io/d2ppo/) | [D2PPO-release](https://github.com/Guowei-Zou/d2ppo-release) |
-| 在线强化学习 | 单智能体 | **OGPO** | 面向实时机器人控制的一步生成式策略优化 | [ACM MM 2026 / arXiv](https://arxiv.org/abs/2601.20701v2) | [项目页](https://ogpo-project.github.io/) | [OGPO](https://github.com/ogpo-project/OGPO) |
-| 在线强化学习 | 多智能体 | **MA-FPPO** | 多智能体流预训练策略优化 | [arXiv](https://arxiv.org/abs/2609.32594) · [Models](https://huggingface.co/ma-fppo/MA-FPPO) | [项目页](https://ma-fppo.github.io/) | [MA-FPPO-release](https://github.com/ma-fppo/MA-FPPO) |
-| 在线强化学习 | 多智能体 | **TeamFlowRL** | 多智能体流策略的在线团队策略优化 | [arXiv](https://arxiv.org/abs/2611.32645) · [Models](https://huggingface.co/teamflowrl/TeamFlowRL) | [项目页](https://teamflowrl.github.io/) | [TeamFlowRL](https://github.com/teamflowrl/TeamFlowRL) |
-| 测试时规划 | 多智能体 | **G2MAF** | 多智能体流策略的测试时梯度引导 | [arXiv](https://arxiv.org/abs/2609.31286) | [项目页](https://g2maf.github.io/) | [G2MAF-release](https://github.com/g2maf/G2MAF) |
-| 测试时规划 | 多智能体 | **MA-WAM** | 用于测试时规划的多智能体世界动作建模 | [arXiv](https://arxiv.org/abs/2609.31281) | [项目页](https://ma-wam.github.io/) | [MA-WAM-release](https://github.com/ma-wam/MA-WAM) |
+| 阶段 | 场景 | 方法 | 研究内容 | 论文 | 项目页 | 代码 | 模型 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 离线学习 | 单智能体 | **DM1** | 带分散正则化的一步 MeanFlow 操作策略 | [arXiv](https://arxiv.org/abs/2510.07865) | [项目页](https://guowei-zou.github.io/dm1/) | [DM1-release](https://github.com/Guowei-Zou/dm1-release) | [Google Drive](https://drive.google.com/drive/folders/1l5JZvx9OBXRW0A6Vy27aO967J85DaKh8?usp=sharing) |
+| 离线学习 | 多智能体 | **CoFlow** | 面向离线多智能体决策的协同少步流生成 | [arXiv](https://arxiv.org/abs/2605.01457) | [项目页](https://guowei-zou.github.io/coflow/) | [CoFlow-release](https://github.com/Guowei-Zou/coflow-release) | [Hugging Face](https://huggingface.co/coflow-project/CoFlow-checkpoints) |
+| 在线强化学习 | 单智能体 | **D2PPO** | 分散损失下的扩散策略预训练与 PPO 微调 | [AAAI 2026 / arXiv](https://arxiv.org/abs/2508.02644) | [项目页](https://guowei-zou.github.io/d2ppo/) | [D2PPO-release](https://github.com/Guowei-Zou/d2ppo-release) | [Google Drive](https://drive.google.com/drive/folders/1aNsu_TzotSxwpSWP5GmBYy8tVO8w2eDv?usp=drive_link) |
+| 在线强化学习 | 单智能体 | **OGPO** | 面向实时机器人控制的一步生成式策略优化 | [ACM MM 2026 / arXiv](https://arxiv.org/abs/2601.20701v2) | [项目页](https://ogpo-project.github.io/) | [OGPO](https://github.com/ogpo-project/OGPO) | [Hugging Face](https://huggingface.co/ogpo-project/OGPO-checkpoints) |
+| 在线强化学习 | 多智能体 | **MA-FPPO** | 多智能体流预训练策略优化 | [arXiv](https://arxiv.org/abs/2609.32594) | [项目页](https://ma-fppo.github.io/) | [MA-FPPO-release](https://github.com/ma-fppo/MA-FPPO) | [Hugging Face](https://huggingface.co/ma-fppo/MA-FPPO) |
+| 在线强化学习 | 多智能体 | **TeamFlowRL** | 多智能体流策略的在线团队策略优化 | [arXiv](https://arxiv.org/abs/2611.32645) | [项目页](https://teamflowrl.github.io/) | [TeamFlowRL](https://github.com/teamflowrl/TeamFlowRL) | [Hugging Face](https://huggingface.co/teamflowrl/TeamFlowRL) |
+| 测试时规划 | 多智能体 | **G2MAF** | 多智能体流策略的测试时梯度引导 | [arXiv](https://arxiv.org/abs/2609.31286) | [项目页](https://g2maf.github.io/) | [G2MAF-release](https://github.com/g2maf/G2MAF) | [Hugging Face](https://huggingface.co/g2maf/G2MAF) |
+| 测试时规划 | 多智能体 | **MA-WAM** | 用于测试时规划的多智能体世界动作建模 | [arXiv](https://arxiv.org/abs/2609.31281) | [项目页](https://ma-wam.github.io/) | [MA-WAM-release](https://github.com/ma-wam/MA-WAM) | [Hugging Face](https://huggingface.co/ma-wam/MA-WAM) |
 
 所有链接的仓库均已公开。各方法分别在独立仓库中发布，尚未整合为统一软件包；安装、数据、检查点和评估流程见各仓库说明。
 

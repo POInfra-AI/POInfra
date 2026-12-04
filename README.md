@@ -43,10 +43,6 @@ https://github.com/user-attachments/assets/c93f9101-ff76-4da4-84df-8372ea182742
 - [2026/12] 🔥 The **POInfra homepage** is online: [poinfra-ai.github.io](https://poinfra-ai.github.io/).
 - [2026/09] **POInfra** is launched. [Code](https://github.com/POInfra-AI/POInfra) · [Video](https://youtu.be/LGSe9EpH0lU)
 
-**Offline learning**
-- [2026/05] **CoFlow** trains coordinated flow models on offline multi-agent data. [Project](https://guowei-zou.github.io/coflow/) · [Paper](https://arxiv.org/abs/2605.01457) · [Code](https://github.com/Guowei-Zou/coflow-release)
-- [2025/10] **DM1** trains one-step MeanFlow policies for manipulation from demonstrations. [Project](https://guowei-zou.github.io/dm1/) · [Paper](https://arxiv.org/abs/2510.07865) · [Code](https://github.com/Guowei-Zou/dm1-release)
-
 **Online RL policy optimization**
 - [2026/11] **TeamFlowRL** optimizes decentralized multi-agent flow policies online as a team. [Project](https://teamflowrl.github.io/) · [Paper](https://arxiv.org/abs/2611.32645) · [Code](https://github.com/teamflowrl/TeamFlowRL) · [Models](https://huggingface.co/teamflowrl/TeamFlowRL) · [Video](https://youtu.be/LGSe9EpH0lU)
 - [2026/09] **MA-FPPO** fine-tunes flow-pretrained multi-agent policies online. [Project](https://ma-fppo.github.io/) · [Paper](https://arxiv.org/abs/2609.32594) · [Code](https://github.com/ma-fppo/MA-FPPO) · [Models](https://huggingface.co/ma-fppo/MA-FPPO)
@@ -56,6 +52,10 @@ https://github.com/user-attachments/assets/c93f9101-ff76-4da4-84df-8372ea182742
 **Test-time planning**
 - [2026/07] **G2MAF** guides multi-agent flow policies with Q-value gradients at test time. [Project](https://g2maf.github.io/) · [Paper](https://arxiv.org/abs/2609.31286) · [Code](https://github.com/g2maf/G2MAF)
 - [2026/07] **MA-WAM** plans with multi-agent world-action models at test time. [Project](https://ma-wam.github.io/) · [Paper](https://arxiv.org/abs/2609.31281) · [Code](https://github.com/ma-wam/MA-WAM)
+
+**Offline learning**
+- [2026/05] **CoFlow** trains coordinated flow models on offline multi-agent data. [Project](https://guowei-zou.github.io/coflow/) · [Paper](https://arxiv.org/abs/2605.01457) · [Code](https://github.com/Guowei-Zou/coflow-release)
+- [2025/10] **DM1** trains one-step MeanFlow policies for manipulation from demonstrations. [Project](https://guowei-zou.github.io/dm1/) · [Paper](https://arxiv.org/abs/2510.07865) · [Code](https://github.com/Guowei-Zou/dm1-release)
 
 ## Three stages, one question
 
@@ -85,16 +85,16 @@ All methods are evaluated on success rate, return or win rate, inference time an
 
 ## Projects
 
-| Stage | Setting | Method | Research focus | Paper | Project | Code |
-| --- | --- | --- | --- | --- | --- | --- |
-| Offline learning | Single-agent | **DM1** | Dispersive MeanFlow for one-step manipulation | [arXiv](https://arxiv.org/abs/2510.07865) | [Website](https://guowei-zou.github.io/dm1/) | [DM1-release](https://github.com/Guowei-Zou/dm1-release) |
-| Offline learning | Multi-agent | **CoFlow** | Coordinated few-step flow for offline multi-agent decision-making | [arXiv](https://arxiv.org/abs/2605.01457) | [Website](https://guowei-zou.github.io/coflow/) | [CoFlow-release](https://github.com/Guowei-Zou/coflow-release) |
-| Online RL | Single-agent | **D2PPO** | Diffusion policy pretraining with dispersive loss and PPO fine-tuning | [AAAI 2026 / arXiv](https://arxiv.org/abs/2508.02644) | [Website](https://guowei-zou.github.io/d2ppo/) | [D2PPO-release](https://github.com/Guowei-Zou/d2ppo-release) |
-| Online RL | Single-agent | **OGPO** | One-step generative policy optimization for real-time robot control | [ACM MM 2026 / arXiv](https://arxiv.org/abs/2601.20701v2) | [Website](https://ogpo-project.github.io/) | [OGPO](https://github.com/ogpo-project/OGPO) |
-| Online RL | Multi-agent | **MA-FPPO** | Multi-agent flow-pretrained policy optimization | [arXiv](https://arxiv.org/abs/2609.32594) · [Models](https://huggingface.co/ma-fppo/MA-FPPO) | [Website](https://ma-fppo.github.io/) | [MA-FPPO-release](https://github.com/ma-fppo/MA-FPPO) |
-| Online RL | Multi-agent | **TeamFlowRL** | Online team policy optimization of decentralized multi-agent flow policies | [arXiv](https://arxiv.org/abs/2611.32645) · [Models](https://huggingface.co/teamflowrl/TeamFlowRL) | [Website](https://teamflowrl.github.io/) | [TeamFlowRL](https://github.com/teamflowrl/TeamFlowRL) |
-| Test-time planning | Multi-agent | **G2MAF** | Test-time gradient guidance for multi-agent flow policies | [arXiv](https://arxiv.org/abs/2609.31286) | [Website](https://g2maf.github.io/) | [G2MAF-release](https://github.com/g2maf/G2MAF) |
-| Test-time planning | Multi-agent | **MA-WAM** | Multi-agent world-action modeling for test-time planning | [arXiv](https://arxiv.org/abs/2609.31281) | [Website](https://ma-wam.github.io/) | [MA-WAM-release](https://github.com/ma-wam/MA-WAM) |
+| Stage | Setting | Method | Research focus | Paper | Project | Code | Models |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Offline learning | Single-agent | **DM1** | Dispersive MeanFlow for one-step manipulation | [arXiv](https://arxiv.org/abs/2510.07865) | [Website](https://guowei-zou.github.io/dm1/) | [DM1-release](https://github.com/Guowei-Zou/dm1-release) | [Google Drive](https://drive.google.com/drive/folders/1l5JZvx9OBXRW0A6Vy27aO967J85DaKh8?usp=sharing) |
+| Offline learning | Multi-agent | **CoFlow** | Coordinated few-step flow for offline multi-agent decision-making | [arXiv](https://arxiv.org/abs/2605.01457) | [Website](https://guowei-zou.github.io/coflow/) | [CoFlow-release](https://github.com/Guowei-Zou/coflow-release) | [Hugging Face](https://huggingface.co/coflow-project/CoFlow-checkpoints) |
+| Online RL | Single-agent | **D2PPO** | Diffusion policy pretraining with dispersive loss and PPO fine-tuning | [AAAI 2026 / arXiv](https://arxiv.org/abs/2508.02644) | [Website](https://guowei-zou.github.io/d2ppo/) | [D2PPO-release](https://github.com/Guowei-Zou/d2ppo-release) | [Google Drive](https://drive.google.com/drive/folders/1aNsu_TzotSxwpSWP5GmBYy8tVO8w2eDv?usp=drive_link) |
+| Online RL | Single-agent | **OGPO** | One-step generative policy optimization for real-time robot control | [ACM MM 2026 / arXiv](https://arxiv.org/abs/2601.20701v2) | [Website](https://ogpo-project.github.io/) | [OGPO](https://github.com/ogpo-project/OGPO) | [Hugging Face](https://huggingface.co/ogpo-project/OGPO-checkpoints) |
+| Online RL | Multi-agent | **MA-FPPO** | Multi-agent flow-pretrained policy optimization | [arXiv](https://arxiv.org/abs/2609.32594) | [Website](https://ma-fppo.github.io/) | [MA-FPPO-release](https://github.com/ma-fppo/MA-FPPO) | [Hugging Face](https://huggingface.co/ma-fppo/MA-FPPO) |
+| Online RL | Multi-agent | **TeamFlowRL** | Online team policy optimization of decentralized multi-agent flow policies | [arXiv](https://arxiv.org/abs/2611.32645) | [Website](https://teamflowrl.github.io/) | [TeamFlowRL](https://github.com/teamflowrl/TeamFlowRL) | [Hugging Face](https://huggingface.co/teamflowrl/TeamFlowRL) |
+| Test-time planning | Multi-agent | **G2MAF** | Test-time gradient guidance for multi-agent flow policies | [arXiv](https://arxiv.org/abs/2609.31286) | [Website](https://g2maf.github.io/) | [G2MAF-release](https://github.com/g2maf/G2MAF) | [Hugging Face](https://huggingface.co/g2maf/G2MAF) |
+| Test-time planning | Multi-agent | **MA-WAM** | Multi-agent world-action modeling for test-time planning | [arXiv](https://arxiv.org/abs/2609.31281) | [Website](https://ma-wam.github.io/) | [MA-WAM-release](https://github.com/ma-wam/MA-WAM) | [Hugging Face](https://huggingface.co/ma-wam/MA-WAM) |
 
 All linked repositories are public. Each method is released in its own repository rather than as a module of a single package; see each repository for setup, data, checkpoints and evaluation.
 
