@@ -31,7 +31,7 @@
 https://github.com/user-attachments/assets/c93f9101-ff76-4da4-84df-8372ea182742
 
 <div align="center">
-  <img src="assets/overview.svg" alt="POInfra 研究架构：数据、预训练、策略优化、推理与评估" width="100%">
+  <a href="https://poinfra-ai.github.io/#research"><img src="https://raw.githubusercontent.com/POInfra-AI/poinfra-ai.github.io/main/assets/architecture_zh.png" alt="POInfra 研究架构：数据、预训练、策略优化、推理与评估" width="100%"></a>
 </div>
 
 ## 最新动态

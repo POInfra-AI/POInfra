@@ -31,7 +31,7 @@ A two-minute introduction to POInfra, with real robot demonstrations and multi-a
 https://github.com/user-attachments/assets/c93f9101-ff76-4da4-84df-8372ea182742
 
 <div align="center">
-  <img src="assets/overview.svg" alt="POInfra research architecture: data, pretraining, policy optimization, inference, and evaluation" width="100%">
+  <a href="https://poinfra-ai.github.io/#research"><img src="https://raw.githubusercontent.com/POInfra-AI/poinfra-ai.github.io/main/assets/architecture_en.png" alt="POInfra research architecture: data, pretraining, policy optimization, inference, and evaluation" width="100%"></a>
 </div>
 
 ## What's NEW!
